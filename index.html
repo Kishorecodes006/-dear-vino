@@ -1,0 +1,1104 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>உனக்காக ஒரு இதயத்தின் எழுத்துகள் ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --pink: #e879a0;
+    --dark-pink: #b94e78;
+    --light: #fff5f8;
+    --text: #49313b;
+    --white: #ffffff;
+    --shadow: 0 8px 30px rgba(100,40,65,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', 'Noto Sans Tamil', sans-serif;
+    background: var(--light);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 15px rgba(0,0,0,.05);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--dark-pink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--pink);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    color: var(--dark-pink);
+    cursor: pointer;
+}
+
+section {
+    padding: 45px 7%;
+    scroll-margin-top: 75px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    color: var(--dark-pink);
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #886b78;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 120px;
+    background:
+    radial-gradient(circle at top left, #ffe0eb, transparent 40%),
+    linear-gradient(135deg,#fff5f8,#fce3ed);
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.hero h1 {
+    font-size: clamp(30px,5vw,55px);
+    color: var(--dark-pink);
+    margin: 15px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    margin: 12px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--dark-pink);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    margin: 12px 5px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #913859;
+    transform: translateY(-3px);
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.about-text {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    font-size: 16px;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+}
+
+.timeline-item {
+    background: white;
+    padding: 22px;
+    border-left: 4px solid var(--pink);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+}
+
+.timeline-item h3 {
+    color: var(--dark-pink);
+    margin-bottom: 8px;
+}
+
+.letter {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    white-space: pre-line;
+}
+
+.book-card {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+.book-icon {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+/* GALLERY */
+
+.gallery-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 9px 20px;
+    border: 1px solid var(--pink);
+    background: white;
+    color: var(--dark-pink);
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: var(--dark-pink);
+    color: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    background: white;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: .4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
+
+.gallery-caption {
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* IMAGE LIGHTBOX */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0,0,0,.94);
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.lightbox.show {
+    display: flex;
+}
+
+.lightbox img {
+    max-height: 80vh;
+    max-width: 90%;
+    object-fit: contain;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.lightbox-controls {
+    position: absolute;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lightbox-controls button {
+    font-size: 35px;
+    color: white;
+    background: rgba(255,255,255,.15);
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+/* AUDIO */
+
+.song-card {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+.song-cover {
+    width: 170px;
+    height: 170px;
+    margin: auto auto 20px;
+    border-radius: 50%;
+    background: linear-gradient(135deg,#f7b4cb,#b94e78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    box-shadow: 0 8px 25px rgba(185,78,120,.25);
+}
+
+.song-card h3 {
+    color: var(--dark-pink);
+    margin-bottom: 5px;
+}
+
+.song-card audio {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.song-note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #8b6c79;
+}
+
+/* VIDEO */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+
+.video-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.video-card video {
+    width: 100%;
+    display: block;
+    background: #222;
+    max-height: 260px;
+}
+
+.video-info {
+    padding: 18px;
+}
+
+.video-info h3 {
+    color: var(--dark-pink);
+    margin-bottom: 5px;
+}
+
+.video-info p {
+    font-size: 13px;
+    color: #806b75;
+}
+
+/* SURPRISE */
+
+.surprise {
+    text-align: center;
+    background: linear-gradient(135deg,#ffe2ec,#fff4f7);
+}
+
+.surprise-message {
+    display: none;
+    max-width: 750px;
+    margin: 25px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    white-space: pre-line;
+}
+
+.surprise-message.show {
+    display: block;
+    animation: fadeIn .8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    background: #542c3d;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px;
+}
+
+@media(max-width:900px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
+
+@media(max-width:600px) {
+    section {
+        padding: 40px 5%;
+        scroll-margin-top: 65px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .letter {
+        padding: 22px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 12px;
+    }
+
+    .gallery-item img {
+        height: 180px;
+    }
+
+    .song-card {
+        padding: 23px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">❤️ என் அக்காவுக்கு</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#memories">Memories</a>
+            <a href="#letters">Letters</a>
+            <a href="#book">Our Book</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#songs">Our Songs</a>
+            <a href="#videos">Videos</a>
+            <a href="#surprise">Surprise</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <div class="heart">❤️</div>
+
+        <h1>உனக்காக ஒரு இதயத்தின் எழுத்துகள்</h1>
+
+        <p>ஒரு தம்பியின் முடிவில்லா அன்புப் பயணம்...</p>
+
+        <p>
+            சில உறவுகளுக்கு பெயர் தேவையில்லை.
+            சில அன்புகளுக்கு எல்லைகள் கிடையாது.
+            என் வாழ்க்கையில் அப்படிப்பட்ட ஒரு உறவு நீ...
+        </p>
+
+        <a href="#about" class="btn">என் மனதிற்குள் வா ❤️</a>
+        <a href="#gallery" class="btn">நம் நினைவுகள் 📸</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">என் அக்காவைப் பற்றி ❤️</h2>
+
+        <p class="section-subtitle">
+            சில மனிதர்கள் வாழ்க்கையில் வருவதில்லை... வாழ்க்கையாகவே மாறிவிடுகிறார்கள்.
+        </p>
+
+        <div class="card about-text">
+            <p>
+                உன்னை அக்கா என்று அழைத்தேன்...
+                ஆனால் உன்னிடம் உணர்ந்த அன்பு அதையும் தாண்டியது.
+
+                <br><br>
+
+                என் மகிழ்ச்சியிலும், என் கஷ்டங்களிலும்,
+                என் வாழ்க்கையின் பல தருணங்களிலும்
+                உன் அன்பும் ஆதரவும் எனக்கு மிகவும் முக்கியமானது.
+
+                <br><br>
+
+                இந்த website உனக்காக உருவாக்கப்பட்ட
+                ஒரு சிறிய நினைவுப் பரிசு.
+
+                <br><br>
+
+                இதற்குள் இருக்கும் ஒவ்வொரு புகைப்படமும்,
+                ஒவ்வொரு பாடலும், ஒவ்வொரு எழுத்தும்
+                என் மனதில் இருக்கும் அன்பின் ஒரு சிறிய பகுதி.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- MEMORIES -->
+
+<section id="memories">
+    <div class="container">
+        <h2 class="section-title">நம் நினைவுகள் 🫂</h2>
+
+        <p class="section-subtitle">
+            மறக்க முடியாத சில தருணங்கள்...
+        </p>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>முதல் சந்திப்பு ❤️</h3>
+                <p>
+                    நம் அறிமுகம் தொடங்கிய அந்த முதல் தருணம்.
+                    அப்போது தெரியவில்லை, இந்த உறவு
+                    இவ்வளவு அழகான நினைவுகளாக மாறும் என்று.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>நம் உரையாடல்கள் 💬</h3>
+                <p>
+                    சின்ன சின்ன பேச்சுகள், சிரிப்புகள்,
+                    கோபங்கள், சமாதானங்கள்...
+                    எல்லாமே எனக்கு நினைவுகள்.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>கஷ்டமான நாட்கள் 🫂</h3>
+                <p>
+                    நான் சோர்ந்திருந்த நேரங்களில்
+                    நீ கொடுத்த ஆதரவை என்னால் மறக்க முடியாது.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>என்றும் நினைவில் ❤️</h3>
+                <p>
+                    நம் வாழ்க்கையில் என்ன மாற்றங்கள் வந்தாலும்,
+                    இந்த அழகான நினைவுகள் என் மனதில் இருக்கும்.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- LETTERS -->
+
+<section id="letters">
+    <div class="container">
+        <h2 class="section-title">என் இதயத்தின் கடிதங்கள் 💌</h2>
+
+        <p class="section-subtitle">
+            சொல்ல முடியாத உணர்வுகள் எழுத்துகளாக...
+        </p>
+
+        <div class="letter">
+            அன்புள்ள அக்காவுக்கு...
+
+            சில உறவுகளை நம்மால் தேர்ந்தெடுக்க முடியாது.
+            ஆனால் சில மனிதர்கள் நம் வாழ்க்கையில் வந்த பிறகு,
+            அவர்கள் நம் மனதிற்கு மிகவும் நெருக்கமானவர்களாக மாறிவிடுகிறார்கள்.
+
+            உன் அன்பு எனக்கு அப்படிப்பட்ட ஒன்று.
+
+            உன்னிடம் எனக்கு இருக்கும் அன்பு
+            எந்த எதிர்பார்ப்புகளையும் கொண்டதல்ல.
+
+            நீ எப்போதும் மகிழ்ச்சியாக இருக்க வேண்டும்.
+            உன் கனவுகள் அனைத்தும் நிறைவேற வேண்டும்.
+            உன் வாழ்க்கையில் நல்ல விஷயங்கள் மட்டுமே நடக்க வேண்டும்.
+
+            இதுதான் என் மனதார்ந்த ஆசை.
+
+            என்றும் உன் அன்பு தம்பி,
+            கிஷோர் ❤️
+        </div>
+    </div>
+</section>
+
+<!-- BOOK -->
+
+<section id="book">
+    <div class="container">
+        <h2 class="section-title">நம் புத்தகம் 📖</h2>
+
+        <p class="section-subtitle">
+            நினைவுகளை எழுத்துகளாக மாற்றிய ஒரு சிறிய முயற்சி.
+        </p>
+
+        <div class="card book-card">
+            <div class="book-icon">📕</div>
+
+            <h3>உனக்காக ஒரு இதயத்தின் எழுத்துகள்</h3>
+
+            <p>ஒரு தம்பியின் முடிவில்லா அன்புப் பயணம்</p>
+
+            <p style="margin:15px 0">
+                எழுதியவர்: கிஷோர்
+            </p>
+
+            <a href="book.pdf" target="_blank" class="btn">
+                புத்தகத்தைப் படிக்க 📖
+            </a>
+
+            <a href="book.pdf" download class="btn">
+                Download PDF
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section id="gallery">
+    <div class="container">
+        <h2 class="section-title">நம் புகைப்படங்கள் 📸</h2>
+
+        <p class="section-subtitle">
+            ஒவ்வொரு புகைப்படத்திற்குப் பின்னாலும் ஒரு அழகான நினைவு இருக்கிறது.
+        </p>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All Photos</button>
+            <button class="filter-btn" data-filter="college">College</button>
+            <button class="filter-btn" data-filter="special">Special Moments</button>
+            <button class="filter-btn" data-filter="other">Others</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+</section>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+    <span class="lightbox-close" id="lightboxClose">&times;</span>
+
+    <div class="lightbox-controls">
+        <button id="prevImage" aria-label="Previous image">❮</button>
+        <button id="nextImage" aria-label="Next image">❯</button>
+    </div>
+
+    <img id="lightboxImage" src="" alt="Memory">
+</div>
+
+<!-- AUDIO SONGS -->
+
+<section id="songs">
+    <div class="container">
+        <h2 class="section-title">நம் பாடல்கள் 🎵</h2>
+
+        <p class="section-subtitle">
+            உனக்காக உருவாக்கிய இரண்டு அன்புப் பாடல்கள் ❤️
+        </p>
+
+        <div class="song-card">
+
+            <div class="song-cover">🎶</div>
+
+            <h3>Song 01 – அக்காவுக்காக ❤️</h3>
+            <p>என் அன்பு அக்காவுக்காக...</p>
+
+            <audio controls preload="metadata">
+                <source src="audio/song-01.mp3" type="audio/mpeg">
+            </audio>
+
+            <hr style="margin:25px 0; opacity:.2">
+
+            <h3>Song 02 – இன்னொரு அன்புப் பாடல் 💗</h3>
+            <p>என் மனதின் இன்னொரு வெளிப்பாடு...</p>
+
+            <audio controls preload="metadata">
+                <source src="audio/song-02.mp3" type="audio/mpeg">
+            </audio>
+
+            <p class="song-note">
+                இந்த இரண்டு பாடல்களும் உனக்காக...
+                ஒவ்வொரு வரியிலும் என் அன்பு இருக்கிறது.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- VIDEO MEMORIES -->
+
+<section id="videos">
+    <div class="container">
+
+        <h2 class="section-title">Video Memories 🎬</h2>
+
+        <p class="section-subtitle">
+            நம் அழகான தருணங்கள் மீண்டும் உயிர் பெறட்டும் ❤️
+        </p>
+
+        <div class="video-grid">
+
+            <div class="video-card">
+                <video controls playsinline preload="metadata">
+                    <source src="videos/memory-video-01.mp4" type="video/mp4">
+                </video>
+                <div class="video-info">
+                    <h3>நினைவு 01 ❤️</h3>
+                    <p>ஒரு அழகான தருணம்...</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <video controls playsinline preload="metadata">
+                    <source src="videos/memory-video-02.mp4" type="video/mp4">
+                </video>
+                <div class="video-info">
+                    <h3>நினைவு 02 ❤️</h3>
+                    <p>மறக்க முடியாத நினைவு...</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <video controls playsinline preload="metadata">
+                    <source src="videos/memory-video-03.mp4" type="video/mp4">
+                </video>
+                <div class="video-info">
+                    <h3>நினைவு 03 ❤️</h3>
+                    <p>நம் அழகான தருணம்...</p>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <video controls playsinline preload="metadata">
+                    <source src="videos/memory-video-04.mp4" type="video/mp4">
+                </video>
+                <div class="video-info">
+                    <h3>நினைவு 04 ❤️</h3>
+                    <p>என்றும் மனதில் இருக்கும் தருணம்...</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SURPRISE -->
+
+<section id="surprise" class="surprise">
+    <div class="container">
+        <h2 class="section-title">ஒரு சிறிய Surprise 💝</h2>
+
+        <p>
+            உனக்காக என் மனதில் இருக்கும் ஒரு சிறிய செய்தி...
+        </p>
+
+        <button class="btn" id="surpriseBtn">
+            Open Your Surprise ❤️
+        </button>
+
+        <div class="surprise-message" id="surpriseMessage">
+            அக்கா...
+
+            இந்த உலகத்தில் எல்லா உறவுகளுக்கும்
+            ஒரு பெயர் இருக்கலாம்.
+
+            ஆனால் சில உறவுகளின் அன்பை
+            எந்தப் பெயராலும் முழுமையாகச் சொல்ல முடியாது.
+
+            நீ என் வாழ்க்கையில் கிடைத்த
+            ஒரு அழகான உறவு.
+
+            உன் சிரிப்பு என்றும் குறையக்கூடாது.
+            உன் கனவுகள் என்றும் நின்றுவிடக்கூடாது.
+            உன் வாழ்க்கை முழுவதும் மகிழ்ச்சி நிறைந்திருக்க வேண்டும்.
+
+            நான் எப்போதும் உன் நலனையும் மகிழ்ச்சியையும் விரும்புவேன்.
+
+            என்றும் உன் அன்பு தம்பி,
+            கிஷோர் ❤️
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>Made with ❤️ by Kishore</p>
+    <p>For someone who will always be special...</p>
+    <p>உனக்காக ஒரு இதயத்தின் எழுத்துகள்</p>
+</footer>
+
+<script>
+
+/* MOBILE MENU */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+    });
+});
+
+
+/* PHOTO GALLERY
+
+   Add your photos here.
+   category: college / special / other
+*/
+
+const memories = [
+    {
+        image: "gallery/memory-01.jpg",
+        title: "நினைவு 01 ❤️",
+        category: "college"
+    },
+    {
+        image: "gallery/memory-02.jpg",
+        title: "நினைவு 02 ❤️",
+        category: "special"
+    },
+    {
+        image: "gallery/memory-03.jpg",
+        title: "நினைவு 03 ❤️",
+        category: "college"
+    },
+    {
+        image: "gallery/memory-04.jpg",
+        title: "நினைவு 04 ❤️",
+        category: "other"
+    },
+    {
+        image: "gallery/memory-05.jpg",
+        title: "நினைவு 05 ❤️",
+        category: "special"
+    },
+    {
+        image: "gallery/memory-06.jpg",
+        title: "நினைவு 06 ❤️",
+        category: "college"
+    },
+    {
+        image: "gallery/memory-07.jpg",
+        title: "நினைவு 07 ❤️",
+        category: "other"
+    },
+    {
+        image: "gallery/memory-08.jpg",
+        title: "நினைவு 08 ❤️",
+        category: "special"
+    }
+];
+
+const galleryGrid = document.getElementById("galleryGrid");
+
+let currentImages = [];
+let currentIndex = 0;
+
+function renderGallery(filter = "all") {
+
+    galleryGrid.innerHTML = "";
+
+    currentImages = memories.filter(item =>
+        filter === "all" || item.category === filter
+    );
+
+    currentImages.forEach((item, index) => {
+
+        const card = document.createElement("div");
+        card.className = "gallery-item";
+
+        const img = document.createElement("img");
+        img.src = item.image;
+        img.alt = item.title;
+        img.loading = "lazy";
+
+        img.onerror = () => {
+            card.style.display = "none";
+        };
+
+        const caption = document.createElement("div");
+        caption.className = "gallery-caption";
+        caption.textContent = item.title;
+
+        card.appendChild(img);
+        card.appendChild(caption);
+
+        card.addEventListener("click", () => {
+            openLightbox(index);
+        });
+
+        galleryGrid.appendChild(card);
+    });
+}
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        document.querySelectorAll(".filter-btn").forEach(btn =>
+            btn.classList.remove("active")
+        );
+
+        button.classList.add("active");
+
+        renderGallery(button.dataset.filter);
+    });
+
+});
+
+renderGallery();
+
+
+/* IMAGE LIGHTBOX */
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+
+function openLightbox(index) {
+
+    currentIndex = index;
+
+    lightboxImage.src = currentImages[currentIndex].image;
+
+    lightbox.classList.add("show");
+}
+
+function changeImage(direction) {
+
+    if (!currentImages.length) return;
+
+    currentIndex =
+        (currentIndex + direction + currentImages.length)
+        % currentImages.length;
+
+    lightboxImage.src = currentImages[currentIndex].image;
+}
+
+document.getElementById("prevImage").addEventListener("click", () => {
+    changeImage(-1);
+});
+
+document.getElementById("nextImage").addEventListener("click", () => {
+    changeImage(1);
+});
+
+document.getElementById("lightboxClose").addEventListener("click", () => {
+    lightbox.classList.remove("show");
+});
+
+lightbox.addEventListener("click", event => {
+    if (event.target === lightbox) {
+        lightbox.classList.remove("show");
+    }
+});
+
+document.addEventListener("keydown", event => {
+
+    if (!lightbox.classList.contains("show")) return;
+
+    if (event.key === "Escape") {
+        lightbox.classList.remove("show");
+    }
+
+    if (event.key === "ArrowLeft") {
+        changeImage(-1);
+    }
+
+    if (event.key === "ArrowRight") {
+        changeImage(1);
+    }
+});
+
+
+/* PAUSE OTHER MEDIA WHEN PLAYING */
+
+const allMedia = document.querySelectorAll("audio, video");
+
+allMedia.forEach(media => {
+    media.addEventListener("play", () => {
+        allMedia.forEach(other => {
+            if (other !== media) {
+                other.pause();
+            }
+        });
+    });
+});
+
+
+/* SURPRISE MESSAGE */
+
+document.getElementById("surpriseBtn").addEventListener("click", () => {
+
+    const message = document.getElementById("surpriseMessage");
+
+    message.classList.toggle("show");
+
+    document.getElementById("surpriseBtn").textContent =
+        message.classList.contains("show")
+        ? "Close Surprise ❤️"
+        : "Open Your Surprise ❤️";
+});
+
+</script>
+
+</body>
+</html>
